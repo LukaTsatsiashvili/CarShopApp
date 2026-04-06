@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Davaleba1</string>
+    <string name="shop">Shop</string>
+    <string name="clothing">Clothing</string>
+    <string name="content_description_search">Search</string>
+    <string name="content_description_check">Check</string>
+    <string name="content_description_sort">Sort</string>
+    <string name="payment">Payment</string>
+    <string name="contact_information">Contact Information</string>
+    <string name="phone_number">+91987654321</string>
+    <string name="email">gmail@example.com</string>
+    <string name="item">Item</string>
+    <string name="discount_5">5% Discount</string>
+    <string name="shipping_options">Shipping Options</string>
+    <string name="standard">Standard</string>
+    <string name="free">FREE</string>
+    <string name="express">Express</string>
+    <string name="express_price">$1,700</string>
+    <string name="total_zero">Total $0</string>
+    <string name="pay">Pay</string>
+    <string name="done">Done!</string>
+    <string name="success_message">Your card has been successfully charged</string>
+    <string name="go_to_first_page">Go To First Page</string>
+</resources>
